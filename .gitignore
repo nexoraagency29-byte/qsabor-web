@@ -1,0 +1,7 @@
+# Screenshots de desarrollo
+Captura de pantalla*.png
+*.screenshot.png
+
+# OS
+.DS_Store
+Thumbs.db

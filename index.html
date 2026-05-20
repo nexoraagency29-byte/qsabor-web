@@ -1,0 +1,2143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q'Sabor Panificados — Frías, Santiago del Estero</title>
+  <meta name="description" content="Panificados artesanales, jugos naturales y productos Ficco Gourmet en Frías, Santiago del Estero. Hacemos delivery. Esquina Alvear y Las Heras.">
+
+  <!-- Open Graph / Instagram / WhatsApp preview -->
+  <meta property="og:type"        content="website">
+  <meta property="og:url"         content="https://qsabor.com.ar/">
+  <meta property="og:title"       content="Q'Sabor Panificados — Frías, Santiago del Estero">
+  <meta property="og:description" content="Pan artesanal, jugos naturales y productos Ficco Gourmet. Hacemos delivery. Encontranos en Esquina Alvear y Las Heras, Frías.">
+  <meta property="og:image"       content="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1200&h=630&fit=crop&q=85">
+  <meta property="og:locale"      content="es_AR">
+  <meta property="og:site_name"   content="Q'Sabor Panificados">
+  <!-- Twitter Card (también lo usa WhatsApp) -->
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="Q'Sabor Panificados — Frías, Santiago del Estero">
+  <meta name="twitter:description" content="Pan artesanal, jugos naturales y productos Ficco Gourmet. Hacemos delivery.">
+  <meta name="twitter:image"       content="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1200&h=630&fit=crop&q=85">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍞</text></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --verde-nav:      #1D2E0C;
+      --verde-primario: #55642E;
+      --verde-btn:      #4A5828;
+      --verde-acento:   #9DC040;
+      --crema:          #EFE8D6;
+      --arena:          #DCC8A1;
+      --marron:         #8B5E34;
+      --oscuro:         #2E2E2E;
+      --blanco:         #FFFFFF;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Montserrat', sans-serif; background: var(--crema); color: var(--oscuro); }
+    section[id] { scroll-margin-top: 72px; }
+
+    /* ── SHARED ─────────────────────────────────────────────────────────── */
+    .section-tag {
+      display: inline-block; font-size: 10px; font-weight: 700;
+      letter-spacing: 3.5px; text-transform: uppercase;
+      color: var(--verde-primario); margin-bottom: 14px;
+    }
+    .section-title {
+      font-size: 46px; font-weight: 800; line-height: 1.08;
+      color: var(--oscuro); margin-bottom: 18px;
+    }
+    .section-title .accent { color: var(--verde-primario); font-style: italic; }
+    .section-subtitle {
+      font-size: 16px; font-weight: 300;
+      line-height: 1.6; color: rgba(46,46,46,0.7);
+    }
+    .btn-verde {
+      display: inline-block; background: var(--verde-btn); color: var(--blanco);
+      border: none; padding: 14px 32px; font-family: 'Montserrat', sans-serif;
+      font-size: 11px; font-weight: 700; letter-spacing: 1.5px;
+      text-transform: uppercase; cursor: pointer; text-decoration: none;
+      border-radius: 8px; transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+      box-shadow: 0 4px 14px rgba(74,88,40,0.3);
+    }
+    .btn-verde:hover { background: #627239; transform: translateY(-2px); box-shadow: 0 8px 20px rgba(74,88,40,0.4); }
+
+    /* ── NAVBAR ─────────────────────────────────────────────────────────── */
+    .navbar {
+      background: var(--verde-nav); height: 72px; display: flex;
+      align-items: center; padding: 0 48px;
+      position: sticky; top: 0; z-index: 1000;
+    }
+    .nav-logo {
+      display: flex; flex-direction: column; align-items: center;
+      text-decoration: none; flex-shrink: 0; margin-right: 44px;
+    }
+    .nav-logo-script {
+      font-family: 'Dancing Script', cursive; font-size: 40px;
+      color: var(--blanco); line-height: 1; letter-spacing: 1px;
+    }
+    .nav-logo-sub {
+      font-size: 7px; font-weight: 600; letter-spacing: 5px;
+      color: rgba(255,255,255,0.55); text-transform: uppercase; margin-top: -3px;
+    }
+    .nav-links {
+      display: flex; list-style: none; gap: 34px;
+      flex: 1; justify-content: center;
+    }
+    .nav-links a {
+      color: rgba(255,255,255,0.88); text-decoration: none;
+      font-size: 12px; font-weight: 600; letter-spacing: 1.2px;
+      text-transform: uppercase; padding-bottom: 3px; transition: color 0.2s;
+    }
+    .nav-links a.active { color: var(--blanco); border-bottom: 2px solid rgba(255,255,255,0.9); }
+    .nav-links a:hover:not(.active) { color: var(--verde-acento); }
+    .nav-pedi-mobile { display: none; }
+    .nav-right { display: flex; align-items: center; gap: 16px; flex-shrink: 0; }
+    .btn-pedi {
+      background: var(--verde-btn); color: var(--blanco); border: none;
+      padding: 11px 24px; font-family: 'Montserrat', sans-serif;
+      font-size: 11px; font-weight: 700; letter-spacing: 1.5px;
+      text-transform: uppercase; cursor: pointer; transition: background 0.2s;
+      border-radius: 8px;
+    }
+    .btn-pedi:hover { background: #627239; }
+    .hamburger {
+      display: none; background: none; border: none;
+      cursor: pointer; color: white; padding: 4px; flex-direction: column;
+      gap: 5px; align-items: center; justify-content: center;
+    }
+    .hamburger span {
+      display: block; width: 22px; height: 2px;
+      background: white; transition: all 0.3s;
+    }
+    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* ── HERO ───────────────────────────────────────────────────────────── */
+    .hero {
+      position: relative; height: calc(100vh - 72px);
+      min-height: 620px; display: flex; align-items: center; overflow: hidden;
+      background-color: var(--verde-nav);
+    }
+    .hero-video {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      object-fit: cover; object-position: center;
+      transition: opacity 1.8s ease;
+    }
+    .hero-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(108deg,
+        rgba(16,28,6,0.94) 0%, rgba(16,28,6,0.85) 40%,
+        rgba(16,28,6,0.50) 68%, rgba(16,28,6,0.18) 100%);
+    }
+    .hero-content {
+      position: relative; z-index: 2; padding: 0 84px; max-width: 680px;
+    }
+    .hero-headline {
+      font-size: 70px; font-weight: 800; line-height: 1.04;
+      color: var(--blanco); margin-bottom: 22px; letter-spacing: -0.5px;
+    }
+    .hero-headline .accent { color: var(--verde-acento); }
+    .hero-sub {
+      font-size: 16.5px; font-weight: 300; color: rgba(255,255,255,0.80);
+      line-height: 1.55; margin-bottom: 30px;
+    }
+    .hero-pills { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 38px; }
+    .pill {
+      display: flex; align-items: center; gap: 8px;
+      font-size: 10.5px; font-weight: 600; letter-spacing: 0.9px;
+      text-transform: uppercase; color: rgba(255,255,255,0.87);
+    }
+    .pill svg { width: 17px; height: 17px; flex-shrink: 0; stroke: rgba(255,255,255,0.82); fill: none; }
+    .pill-divider {
+      width: 1px; height: 18px;
+      background: rgba(255,255,255,0.32); flex-shrink: 0;
+    }
+    .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn-solid {
+      background: var(--verde-btn); color: var(--blanco); border: 2px solid var(--verde-btn);
+      padding: 14px 28px; font-family: 'Montserrat', sans-serif; font-size: 11px;
+      font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase;
+      cursor: pointer; transition: all 0.2s; border-radius: 8px;
+      box-shadow: 0 4px 16px rgba(74,88,40,0.35); text-decoration: none; display: inline-block;
+    }
+    .btn-solid:hover { background: #627239; border-color: #627239; transform: translateY(-2px); box-shadow: 0 8px 22px rgba(74,88,40,0.45); }
+    .btn-outline {
+      background: transparent; color: var(--blanco);
+      border: 2px solid rgba(255,255,255,0.78); padding: 14px 28px;
+      font-family: 'Montserrat', sans-serif; font-size: 11px;
+      font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase;
+      cursor: pointer; transition: all 0.2s; border-radius: 8px; text-decoration: none; display: inline-block;
+    }
+    .btn-outline:hover { background: rgba(255,255,255,0.12); transform: translateY(-2px); }
+    .circ-badge {
+      position: absolute; right: 88px; top: 52px;
+      width: 150px; height: 150px; z-index: 3;
+    }
+    .circ-badge-ring {
+      width: 100%; height: 100%; border-radius: 50%;
+      border: 2.5px solid rgba(255,255,255,0.72);
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      text-align: center; position: relative;
+    }
+    .circ-badge-ring::after {
+      content: ''; position: absolute; inset: 9px;
+      border-radius: 50%; border: 1px solid rgba(255,255,255,0.28);
+    }
+    .cb-top    { font-size: 8.5px; font-weight: 600; letter-spacing: 1.8px; text-transform: uppercase; color: rgba(255,255,255,0.78); margin-bottom: 3px; }
+    .cb-big    { font-size: 26px;  font-weight: 900; color: var(--blanco); letter-spacing: 2px; line-height: 1; }
+    .cb-mid    { font-size: 17px;  font-weight: 700; color: var(--blanco); letter-spacing: 2px; line-height: 1; margin-bottom: 3px; }
+    .cb-bottom { font-size: 8.5px; font-weight: 600; letter-spacing: 1.8px; text-transform: uppercase; color: rgba(255,255,255,0.78); }
+    .circ-badge .cb-wheat { position: absolute; top: 50%; transform: translateY(-50%); }
+    .circ-badge .cb-wheat-left  { left: -32px; }
+    .circ-badge .cb-wheat-right { right: -32px; transform: translateY(-50%) scaleX(-1); }
+
+    /* ── STATS BAR ──────────────────────────────────────────────────────── */
+    .stats-bar {
+      background: var(--crema); display: flex;
+      align-items: stretch; border-top: 1px solid rgba(0,0,0,0.07);
+    }
+    .stat {
+      flex: 1; display: flex; align-items: center; gap: 16px;
+      padding: 28px 20px; justify-content: center;
+    }
+    .stat + .stat { border-left: 1px solid rgba(0,0,0,0.1); }
+    .stat-ico { width: 40px; height: 40px; flex-shrink: 0; }
+    .stat-info { display: flex; flex-direction: column; }
+    .stat-num { font-size: 30px; font-weight: 700; color: var(--verde-primario); line-height: 1; }
+    .stat-lbl { font-size: 10.5px; font-weight: 700; letter-spacing: 0.4px; text-transform: uppercase; color: var(--oscuro); margin-top: 1px; }
+    .stat-sub { font-size: 10px; font-weight: 400; color: rgba(46,46,46,0.55); }
+
+    /* ── BOTTOM BANNER ──────────────────────────────────────────────────── */
+    .bottom-banner {
+      background: var(--verde-primario); padding: 16px 40px;
+      display: flex; align-items: center; justify-content: center; gap: 26px; overflow: hidden;
+    }
+    .bottom-banner-text {
+      font-size: 11px; font-weight: 600; letter-spacing: 3.8px;
+      text-transform: uppercase; color: var(--arena); white-space: nowrap;
+    }
+    .banner-deco { flex-shrink: 0; }
+
+    /* ── NOSOTROS ───────────────────────────────────────────────────────── */
+    .nosotros {
+      display: grid; grid-template-columns: 1fr 1fr;
+      min-height: 700px; background: var(--crema);
+    }
+    .nosotros-content {
+      padding: 100px 80px; display: flex;
+      flex-direction: column; justify-content: center;
+    }
+    .nosotros-content .section-subtitle { margin-bottom: 48px; }
+    .values-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-bottom: 48px; }
+    .value-item { display: flex; align-items: flex-start; gap: 14px; }
+    .value-icon {
+      width: 42px; height: 42px; background: rgba(85,100,46,0.1);
+      border-radius: 50%; display: flex; align-items: center;
+      justify-content: center; flex-shrink: 0;
+    }
+    .value-icon svg { width: 20px; height: 20px; stroke: var(--verde-primario); fill: none; }
+    .value-text h4 { font-size: 13px; font-weight: 700; color: var(--oscuro); margin-bottom: 3px; }
+    .value-text p  { font-size: 12px; font-weight: 400; color: rgba(46,46,46,0.6); line-height: 1.5; }
+    .nosotros-img {
+      background-image: url('https://images.unsplash.com/photo-1549931319-a545dcf3bc7c?w=900&q=85&fit=crop');
+      background-size: cover; background-position: center; position: relative;
+    }
+    .nosotros-img::before {
+      content: ''; position: absolute; inset: 0; background: rgba(55,70,20,0.15);
+    }
+    .nosotros-img-badge {
+      position: absolute; bottom: 48px; left: -52px;
+      background: var(--verde-nav); color: white; padding: 24px 32px; width: 200px;
+      border-radius: 12px;
+    }
+    .nosotros-img-badge span   { display: block; font-size: 9px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; color: var(--arena); margin-bottom: 4px; }
+    .nosotros-img-badge strong { font-size: 26px; font-weight: 800; color: white; display: block; line-height: 1; }
+
+    /* ── PRODUCTOS ──────────────────────────────────────────────────────── */
+    .productos { background: white; padding: 100px 0 80px; }
+    .productos-header {
+      padding: 0 80px 60px; display: flex;
+      justify-content: space-between; align-items: flex-end;
+    }
+    .products-grid { display: grid; grid-template-columns: repeat(4, 1fr); }
+    .product-card { position: relative; height: 480px; overflow: hidden; cursor: pointer; }
+    .product-card-bg {
+      position: absolute; inset: 0; background-size: cover;
+      background-position: center; transition: transform 0.5s ease;
+    }
+    .product-card:hover .product-card-bg { transform: scale(1.07); }
+    .product-card-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(to top, rgba(16,28,6,0.90) 0%, rgba(16,28,6,0.40) 55%, rgba(16,28,6,0.10) 100%);
+      transition: background 0.3s;
+    }
+    .product-card:hover .product-card-overlay {
+      background: linear-gradient(to top, rgba(16,28,6,0.95) 0%, rgba(16,28,6,0.60) 60%, rgba(16,28,6,0.20) 100%);
+    }
+    .product-card-content { position: absolute; bottom: 0; left: 0; right: 0; padding: 32px 28px; color: white; }
+    .product-tag { font-size: 9px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--verde-acento); margin-bottom: 8px; }
+    .product-name { font-size: 22px; font-weight: 800; line-height: 1.15; margin-bottom: 10px; }
+    .product-desc {
+      font-size: 12.5px; font-weight: 300; color: rgba(255,255,255,0.75);
+      line-height: 1.5; margin-bottom: 0; max-height: 0; overflow: hidden;
+      transition: max-height 0.3s ease, margin-bottom 0.3s ease;
+    }
+    .product-card:hover .product-desc { max-height: 60px; margin-bottom: 20px; }
+    .product-link {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 11px; font-weight: 700; letter-spacing: 1.5px;
+      text-transform: uppercase; color: white; text-decoration: none;
+      opacity: 0; transform: translateY(8px); transition: opacity 0.3s, transform 0.3s;
+    }
+    .product-card:hover .product-link { opacity: 1; transform: translateY(0); }
+    .product-link svg { width: 14px; height: 14px; stroke: white; fill: none; }
+
+    /* ── REVEAL ANIMATION (sistema unificado de entrada) ────────────────── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.65s cubic-bezier(.22,1,.36,1), transform 0.65s cubic-bezier(.22,1,.36,1);
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+
+    /* ── TIENDAS (con Google Maps) ───────────────────────────────────────── */
+    .tiendas {
+      display: grid;
+      grid-template-columns: 420px 1fr;
+      min-height: 660px;
+      background: var(--verde-nav);
+    }
+    .tiendas-panel {
+      padding: 72px 48px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 0;
+      overflow-y: auto;
+    }
+    .tiendas-panel .section-tag  { color: var(--arena); }
+    .tiendas-panel .section-title { color: white; margin-bottom: 12px; }
+    .tiendas-panel .section-title .accent { color: var(--verde-acento); font-style: normal; }
+    .tiendas-panel .section-subtitle { color: rgba(255,255,255,0.6); margin-bottom: 36px; font-size: 14px; }
+    .store-list { display: flex; flex-direction: column; gap: 0; margin-bottom: 36px; }
+    .store-item {
+      display: flex; align-items: flex-start; gap: 14px;
+      padding: 16px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      cursor: pointer; transition: background 0.2s;
+    }
+    .store-item:first-child { border-top: 1px solid rgba(255,255,255,0.08); }
+    .store-pin {
+      width: 32px; height: 32px; background: rgba(157,192,64,0.15);
+      border-radius: 50%; display: flex; align-items: center;
+      justify-content: center; flex-shrink: 0; margin-top: 2px;
+    }
+    .store-pin svg { width: 14px; height: 14px; fill: var(--verde-acento); }
+    .store-info { flex: 1; }
+    .store-name  { font-size: 13px; font-weight: 700; color: rgba(255,255,255,0.9); margin-bottom: 2px; }
+    .store-addr  { font-size: 11.5px; font-weight: 400; color: rgba(255,255,255,0.5); }
+    .store-hrs   { font-size: 10.5px; font-weight: 600; color: var(--verde-acento); margin-top: 2px; }
+    .store-link  {
+      font-size: 10px; font-weight: 700; letter-spacing: 1px;
+      text-transform: uppercase; color: rgba(255,255,255,0.4);
+      text-decoration: none; white-space: nowrap; align-self: center;
+      transition: color 0.2s;
+    }
+    .store-link:hover { color: var(--verde-acento); }
+    .store-item--featured {
+      background: rgba(157,192,64,0.06);
+      border-radius: 8px;
+      padding: 20px 16px;
+      border: 1px solid rgba(157,192,64,0.25) !important;
+    }
+    .store-item--featured .store-name { font-size: 15px; color: white; }
+    .store-item--featured .store-addr { font-size: 12.5px; color: rgba(255,255,255,0.65); margin-top: 4px; }
+    .store-item--featured .store-hrs  { font-size: 12px; margin-top: 6px; }
+    .btn-tiendas {
+      background: var(--verde-acento); color: var(--verde-nav); border: none;
+      padding: 14px 28px; font-family: 'Montserrat', sans-serif;
+      font-size: 11px; font-weight: 700; letter-spacing: 1.5px;
+      text-transform: uppercase; cursor: pointer; transition: background 0.2s, transform 0.15s;
+      align-self: flex-start; border-radius: 8px;
+    }
+    .btn-tiendas:hover { background: #b0d44a; transform: translateY(-2px); }
+    .tiendas-map-wrap {
+      position: relative;
+      min-height: 500px;
+    }
+    .tiendas-map-wrap iframe {
+      position: absolute; inset: 0;
+      width: 100%; height: 100%; border: none;
+    }
+
+    /* ── CONTACTO ───────────────────────────────────────────────────────── */
+    .contacto { background: var(--crema); padding: 100px 80px; }
+    .contacto-inner { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 80px; align-items: start; }
+    .contacto-form .section-title { margin-bottom: 8px; }
+    .contacto-form .section-subtitle { margin-bottom: 40px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .form-group { display: flex; flex-direction: column; margin-bottom: 20px; }
+    .form-label { font-size: 10px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: rgba(46,46,46,0.6); margin-bottom: 8px; }
+    .form-input, .form-select, .form-textarea {
+      background: transparent; border: none; border-bottom: 2px solid rgba(46,46,46,0.2);
+      padding: 10px 0; font-family: 'Montserrat', sans-serif; font-size: 14px;
+      font-weight: 400; color: var(--oscuro); outline: none; transition: border-color 0.2s; width: 100%;
+    }
+    .form-input:focus, .form-select:focus, .form-textarea:focus { border-bottom-color: var(--verde-primario); }
+    .form-select { appearance: none; cursor: pointer; background: transparent; }
+    .form-textarea { resize: none; height: 100px; margin-top: 4px; }
+    .contacto-info { padding-top: 20px; }
+    .contacto-info .section-tag { margin-bottom: 20px; }
+    .info-block { margin-bottom: 36px; }
+    .info-block h4 { font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: rgba(46,46,46,0.5); margin-bottom: 10px; }
+    .info-block p, .info-block a { font-size: 15px; font-weight: 500; color: var(--oscuro); text-decoration: none; display: block; line-height: 1.8; transition: color 0.2s; }
+    .info-block a:hover { color: var(--verde-primario); }
+    /* ── SOCIAL LINKS ───────────────────────────────────────────────────── */
+    .social-links { display: flex; gap: 20px; margin-top: 14px; flex-wrap: wrap; }
+    .social-link {
+      display: flex; flex-direction: column; align-items: center; gap: 8px;
+      text-decoration: none; opacity: 0;
+      transition: transform 0.35s cubic-bezier(.34,1.56,.64,1);
+    }
+    .social-link:hover { transform: translateY(-7px); }
+    .social-icon-wrap {
+      width: 58px; height: 58px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      transition: box-shadow 0.3s, transform 0.3s;
+    }
+    .social-link:hover .social-icon-wrap { transform: scale(1.1); }
+    .social-icon-wrap svg { width: 24px; height: 24px; fill: white; display: block; }
+    .social-name {
+      font-size: 9px; font-weight: 700; letter-spacing: 1.2px;
+      text-transform: uppercase; color: rgba(46,46,46,0.5);
+      transition: color 0.2s;
+    }
+    .social-link:hover .social-name { color: var(--verde-primario); }
+    /* Brand — Instagram */
+    .social-ig .social-icon-wrap {
+      background: linear-gradient(135deg, #f09433 0%, #e6683c 22%, #dc2743 46%, #cc2366 72%, #bc1888 100%);
+      box-shadow: 0 6px 20px rgba(188,24,136,0.4);
+    }
+    .social-ig:hover .social-icon-wrap { box-shadow: 0 12px 32px rgba(188,24,136,0.65); }
+    /* Brand — TikTok (efecto doble sombra característico del logo) */
+    .social-tk .social-icon-wrap {
+      background: #010101;
+      box-shadow: -3px 3px 0 0 #EE1D52, 3px -3px 0 0 #69C9D0, 0 6px 18px rgba(0,0,0,0.45);
+    }
+    .social-tk:hover .social-icon-wrap {
+      box-shadow: -4px 4px 0 0 #EE1D52, 4px -4px 0 0 #69C9D0, 0 12px 28px rgba(105,201,208,0.4);
+    }
+    /* Brand — WhatsApp */
+    .social-wa .social-icon-wrap {
+      background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+      box-shadow: 0 6px 20px rgba(37,211,102,0.4);
+    }
+    .social-wa:hover .social-icon-wrap { box-shadow: 0 12px 32px rgba(37,211,102,0.65); }
+    /* Entrada animada stagger — activa con .social-animate */
+    @keyframes socialPop {
+      0%   { opacity: 0; transform: translateY(20px) scale(0.6); }
+      70%  { transform: translateY(-6px) scale(1.07); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .social-links.social-animate .social-link { animation: socialPop 0.55s cubic-bezier(.34,1.56,.64,1) forwards; }
+    .social-links.social-animate .social-link:nth-child(1) { animation-delay: 0.05s; }
+    .social-links.social-animate .social-link:nth-child(2) { animation-delay: 0.2s; }
+    .social-links.social-animate .social-link:nth-child(3) { animation-delay: 0.35s; }
+    .horarios-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 16px; }
+    .horario-row { display: flex; justify-content: space-between; font-size: 13px; padding: 4px 0; border-bottom: 1px solid rgba(0,0,0,0.06); }
+    .horario-row .dia { font-weight: 500; color: var(--oscuro); }
+    .horario-row .hrs { font-weight: 600; color: var(--verde-primario); }
+
+    /* ── FOOTER ─────────────────────────────────────────────────────────── */
+    .footer { background: var(--verde-nav); padding: 72px 80px 0; }
+    .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 48px; padding-bottom: 56px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .footer-brand .footer-logo-script { font-family: 'Dancing Script', cursive; font-size: 44px; color: white; line-height: 1; letter-spacing: 1px; display: block; }
+    .footer-brand .footer-logo-sub { font-size: 7px; font-weight: 600; letter-spacing: 5px; color: rgba(255,255,255,0.4); text-transform: uppercase; display: block; margin-top: -4px; margin-bottom: 20px; }
+    .footer-tagline { font-size: 13px; font-weight: 300; color: rgba(255,255,255,0.5); line-height: 1.7; margin-bottom: 28px; }
+    .footer-social { display: flex; gap: 12px; }
+    .footer-social-link {
+      width: 40px; height: 40px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      text-decoration: none;
+      transition: transform 0.3s cubic-bezier(.34,1.56,.64,1), box-shadow 0.3s, filter 0.2s;
+    }
+    .footer-social-link:hover { transform: translateY(-4px) scale(1.1); filter: brightness(1.15); }
+    .footer-social-link svg { width: 18px; height: 18px; fill: white; display: block; }
+    .footer-social-link.social-ig {
+      background: linear-gradient(135deg, #f09433 0%, #e6683c 22%, #dc2743 46%, #cc2366 72%, #bc1888 100%);
+      box-shadow: 0 3px 12px rgba(188,24,136,0.4);
+    }
+    .footer-social-link.social-ig:hover { box-shadow: 0 6px 20px rgba(188,24,136,0.6); }
+    .footer-social-link.social-tk {
+      background: #010101;
+      box-shadow: -2px 2px 0 0 #EE1D52, 2px -2px 0 0 #69C9D0, 0 3px 12px rgba(0,0,0,0.5);
+    }
+    .footer-social-link.social-tk:hover { box-shadow: -3px 3px 0 0 #EE1D52, 3px -3px 0 0 #69C9D0, 0 6px 18px rgba(105,201,208,0.4); }
+    .footer-social-link.social-wa {
+      background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+      box-shadow: 0 3px 12px rgba(37,211,102,0.4);
+    }
+    .footer-social-link.social-wa:hover { box-shadow: 0 6px 20px rgba(37,211,102,0.6); }
+    .footer-col h5 { font-size: 9px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: rgba(255,255,255,0.4); margin-bottom: 20px; }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .footer-col ul li a { font-size: 13px; font-weight: 400; color: rgba(255,255,255,0.65); text-decoration: none; transition: color 0.2s; }
+    .footer-col ul li a:hover { color: var(--verde-acento); }
+    .footer-contact-item { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 14px; }
+    .footer-contact-item svg { width: 15px; height: 15px; flex-shrink: 0; margin-top: 2px; stroke: rgba(255,255,255,0.4); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .footer-contact-item span { font-size: 13px; font-weight: 400; color: rgba(255,255,255,0.65); line-height: 1.5; }
+    .footer-bottom { padding: 22px 0; display: flex; align-items: center; justify-content: space-between; }
+    .footer-copy { font-size: 11px; font-weight: 400; color: rgba(255,255,255,0.3); }
+    .footer-legal { display: flex; gap: 24px; }
+    .footer-legal a { font-size: 11px; font-weight: 400; color: rgba(255,255,255,0.3); text-decoration: none; transition: color 0.2s; }
+    .footer-legal a:hover { color: rgba(255,255,255,0.7); }
+
+    /* ── CARTA COMPLETA ─────────────────────────────────────────────────── */
+    .carta { background: #F0E8D2; padding: 100px 80px 60px; position: relative; }
+    .carta::before {
+      content: '';
+      position: absolute; top: -40px; left: 0; right: 0; height: 40px;
+      background: #F0E8D2;
+      clip-path: ellipse(55% 100% at 50% 100%);
+      pointer-events: none;
+    }
+    .carta-header { text-align: center; margin-bottom: 60px; }
+    .carta-header .section-subtitle { max-width: 500px; margin: 0 auto; }
+    /* ── ACORDEÓN CARTA ─────────────────────────────────────────────────── */
+    .carta-cat { margin-bottom: 10px; border-radius: 14px; overflow: hidden; }
+    .carta-cat-btn {
+      width: 100%; display: flex; align-items: center; gap: 12px;
+      background: white; border: none; cursor: pointer;
+      padding: 18px 22px; text-align: left;
+      border-radius: 14px;
+      transition: background 0.2s, border-radius 0.3s;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    }
+    .carta-cat-btn:hover { background: #f7f7f5; }
+    .carta-cat-btn.open { border-radius: 14px 14px 0 0; box-shadow: none; }
+    .carta-cat-dot {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: var(--verde-acento); flex-shrink: 0;
+    }
+    .carta-cat-label {
+      font-size: 10px; font-weight: 800; letter-spacing: 2.5px;
+      text-transform: uppercase; color: var(--verde-primario); flex: 1;
+    }
+    .carta-cat-count {
+      font-size: 11px; font-weight: 600;
+      color: rgba(46,46,46,0.35); margin-right: 4px;
+    }
+    .carta-cat-arrow {
+      width: 18px; height: 18px; flex-shrink: 0;
+      stroke: var(--verde-primario); fill: none; stroke-width: 2.5;
+      stroke-linecap: round; stroke-linejoin: round;
+      transition: transform 0.35s cubic-bezier(.22,1,.36,1);
+    }
+    .carta-cat-btn.open .carta-cat-arrow { transform: rotate(180deg); }
+    .carta-cat-body {
+      overflow: hidden;
+      max-height: 0;
+      transition: max-height 0.5s cubic-bezier(.22,1,.36,1);
+      background: white;
+      border-radius: 0 0 14px 14px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+    }
+    .carta-cat-body.open { max-height: 3000px; }
+    .carta-cat-body-inner { padding: 20px 22px 24px; }
+    /* Grid → flex para que última fila no quede con huecos gigantes */
+    .carta-grid {
+      display: flex; flex-wrap: wrap; gap: 18px;
+    }
+    .carta-item {
+      flex: 0 0 calc(25% - 14px);
+      background: white; overflow: hidden;
+      border-radius: 16px;
+      box-shadow: 0 2px 14px rgba(0,0,0,0.07);
+      transition: transform 0.35s cubic-bezier(.22,1,.36,1), box-shadow 0.35s;
+      cursor: default;
+    }
+    .carta-item:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 48px rgba(0,0,0,0.13);
+    }
+    /* Contenedor imagen */
+    .carta-img {
+      height: 185px; width: 100%;
+      background-size: cover; background-position: center;
+      transition: transform 0.55s cubic-bezier(.22,1,.36,1);
+      overflow: hidden;
+    }
+    .carta-item:hover .carta-img { transform: scale(1.07); }
+    .carta-body { padding: 18px; }
+    .carta-name {
+      font-size: 13px; font-weight: 700; color: var(--oscuro);
+      margin-bottom: 8px; line-height: 1.35; text-transform: capitalize;
+    }
+    .carta-price-row { display: flex; align-items: baseline; gap: 6px; margin-bottom: 12px; }
+    .carta-price { font-size: 20px; font-weight: 900; color: var(--verde-primario); line-height: 1; }
+    .carta-unit { font-size: 10px; font-weight: 600; color: rgba(46,46,46,0.45); letter-spacing: 0.5px; }
+    /* Botón PEDIR — píldora verde */
+    .carta-wa {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 9.5px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase;
+      color: #25D366; text-decoration: none;
+      background: rgba(37,211,102,0.10);
+      border: 1.5px solid rgba(37,211,102,0.35);
+      padding: 6px 14px; border-radius: 20px;
+      transition: background 0.2s, border-color 0.2s, color 0.2s, transform 0.15s;
+    }
+    .carta-wa:hover {
+      background: #25D366; color: white; border-color: #25D366;
+      transform: translateY(-1px);
+    }
+    .carta-wa:hover svg { fill: white; }
+    .carta-wa svg { width: 12px; height: 12px; fill: #25D366; transition: fill 0.2s; }
+    /* Animación de entrada stagger */
+    @keyframes cardFadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .carta-item.card-visible {
+      animation: cardFadeUp 0.45s cubic-bezier(.22,1,.36,1) both;
+    }
+
+    /* ── PLACEHOLDER CARTA (sin imagen aún) ────────────────────────────── */
+    .carta-img--placeholder {
+      background-color: var(--crema);
+      background-image: none !important;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .carta-img--placeholder::after {
+      content: '📷';
+      font-size: 36px; opacity: 0.35;
+    }
+    .carta-img--placeholder-msg {
+      display: flex; flex-direction: column; align-items: center;
+      gap: 14px; padding: 40px 20px; text-align: center;
+      color: rgba(46,46,46,0.5); font-size: 13px; line-height: 1.6;
+    }
+    .carta-img--placeholder-msg a { color: var(--verde-primario); font-weight: 600; }
+
+    /* ── DELIVERY BANNER ────────────────────────────────────────────────── */
+    .delivery-banner {
+      background: var(--verde-primario);
+      padding: 28px 80px;
+    }
+    .delivery-inner {
+      display: flex; align-items: center; gap: 24px;
+      max-width: 1200px; margin: 0 auto;
+    }
+    .delivery-icon {
+      width: 64px; height: 64px; border-radius: 50%;
+      background: rgba(255,255,255,0.15);
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .delivery-text {
+      flex: 1; display: flex; flex-direction: column; gap: 3px;
+    }
+    .delivery-text strong {
+      font-size: 18px; font-weight: 800; color: white; letter-spacing: -0.2px;
+    }
+    .delivery-text span {
+      font-size: 13px; font-weight: 400; color: rgba(255,255,255,0.72);
+    }
+    .btn-delivery {
+      background: var(--verde-acento); color: var(--verde-nav);
+      border: none; padding: 13px 26px;
+      font-family: 'Montserrat', sans-serif; font-size: 11px;
+      font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase;
+      text-decoration: none; border-radius: 8px; white-space: nowrap;
+      transition: background 0.2s, transform 0.15s;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+    }
+    .btn-delivery:hover { background: #b0d44a; transform: translateY(-2px); }
+    @media (max-width: 768px) {
+      .delivery-banner { padding: 28px 24px; }
+      .delivery-inner { flex-wrap: wrap; gap: 16px; }
+      .delivery-text strong { font-size: 16px; }
+      .btn-delivery { width: 100%; text-align: center; }
+    }
+
+    /* ── WHATSAPP FLOTANTE ───────────────────────────────────────────────── */
+    .wa-float {
+      position: fixed; bottom: 28px; right: 28px; z-index: 900;
+      width: 58px; height: 58px; border-radius: 50%;
+      background: #25D366; color: white;
+      display: flex; align-items: center; justify-content: center;
+      text-decoration: none; box-shadow: 0 4px 20px rgba(37,211,102,0.45);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .wa-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(37,211,102,0.65); }
+    .wa-float svg { width: 30px; height: 30px; fill: white; }
+    .wa-float::before {
+      content: ''; position: absolute; inset: -4px; border-radius: 50%;
+      border: 2px solid rgba(37,211,102,0.35);
+      animation: waRing 2s 2s ease-out 5;
+    }
+    @keyframes waRing {
+      0%   { transform: scale(1);    opacity: 0.8; }
+      100% { transform: scale(1.35); opacity: 0; }
+    }
+
+    /* ════════════════════════════════════════════════════════════════════
+       RESPONSIVE — TABLET  max-width: 1024px
+    ════════════════════════════════════════════════════════════════════ */
+    @media (max-width: 1024px) {
+      .navbar { padding: 0 32px; }
+      .nav-links { gap: 22px; }
+      .nav-links a { font-size: 11px; }
+      .hero-content { padding: 0 48px; }
+      .hero-headline { font-size: 56px; }
+      .circ-badge { right: 40px; top: 40px; width: 130px; height: 130px; }
+      .cb-big { font-size: 22px; }
+      .cb-mid { font-size: 14px; }
+      .nosotros-content { padding: 80px 48px; }
+      .section-title { font-size: 38px; }
+      .productos-header { padding: 0 48px 48px; }
+      .products-grid { grid-template-columns: repeat(2, 1fr); }
+      .carta { padding: 80px 48px; }
+      .carta-grid { gap: 16px; }
+      .carta-item { flex: 0 0 calc(33.333% - 11px); }
+      .tiendas { grid-template-columns: 360px 1fr; }
+      .tiendas-panel { padding: 60px 36px; }
+      .contacto { padding: 80px 48px; }
+      .footer { padding: 60px 48px 0; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+    }
+
+    /* ════════════════════════════════════════════════════════════════════
+       RESPONSIVE — MOBILE  max-width: 768px
+    ════════════════════════════════════════════════════════════════════ */
+    @media (max-width: 768px) {
+      section[id] { scroll-margin-top: 68px; }
+
+      /* Navbar mobile */
+      .navbar { height: 68px; padding: 0 20px; }
+      .nav-logo { margin-right: 0; }
+      .nav-logo-script { font-size: 38px; }
+      .nav-logo-sub { font-size: 8px; letter-spacing: 4px; }
+      .nav-links {
+        display: none;
+        position: absolute; top: 68px; left: 0; right: 0;
+        background: var(--verde-nav); flex-direction: column;
+        padding: 8px 0; gap: 0; z-index: 999;
+        border-top: 1px solid rgba(255,255,255,0.08);
+        box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+      }
+      .nav-links.mobile-open { display: flex; }
+      .nav-links li { width: 100%; }
+      .nav-links a {
+        display: block; padding: 14px 24px;
+        border-bottom: 1px solid rgba(255,255,255,0.06);
+        font-size: 13px; letter-spacing: 1px;
+      }
+      .nav-links a.active { border-bottom-width: 1px; }
+      .nav-pedi-mobile { border-top: 1px solid rgba(255,255,255,0.14) !important; }
+      .nav-pedi-mobile a {
+        color: var(--verde-acento) !important; font-weight: 700 !important;
+        letter-spacing: 1.5px;
+      }
+      .nav-right { gap: 12px; }
+      .btn-pedi { display: none; }
+      .hamburger { display: flex; }
+
+      /* ── NAVBAR FIXED en mobile: el hero pasa por DETRÁS como en Onyx ── */
+      .navbar {
+        position: fixed;
+        top: 0; left: 0; right: 0;
+        z-index: 1000;
+        background: rgba(29,46,12,0.55);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        transition: background 0.3s;
+      }
+      .navbar.scrolled {
+        background: var(--verde-nav);
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+      }
+      /* ── MOBILE HERO: foto real en lugar del video ───────────────────── */
+      /* El video AI-generado tiene contenido concentrado en un sector del frame.
+         En portrait móvil no puede cubrir bien. Usamos foto real del local. */
+      #vidA, #vidB { display: none; }
+      .hero {
+        height: 100svh;
+        min-height: 600px;
+        margin-top: 0;
+        align-items: flex-start;
+        overflow: hidden;
+        background-image: url('img/hero-mobile.png');
+        background-size: cover;
+        background-position: 22% 50%;
+      }
+      /* Overlay sobre foto: más denso a la izquierda (donde va el texto)
+         y transparente al centro-derecha para mostrar el pan y la taza */
+      .hero-overlay {
+        background:
+          linear-gradient(to right,
+            rgba(10,18,5,0.92) 0%,
+            rgba(10,18,5,0.60) 45%,
+            rgba(10,18,5,0.30) 100%),
+          linear-gradient(to bottom,
+            rgba(10,18,5,0.70)  0%,
+            rgba(10,18,5,0.05) 28%,
+            rgba(8,18,2, 0.05) 62%,
+            rgba(8,18,2, 0.82) 100%);
+      }
+      /* Contenido: padding-top cubre navbar(72px) + espacio visual */
+      .hero-content { padding: 100px 24px 48px; max-width: 100%; width: 100%; }
+      .hero-headline { font-size: 36px; margin-bottom: 10px; letter-spacing: -0.2px; line-height: 1.1; }
+      .hero-sub { font-size: 13.5px; margin-bottom: 14px; line-height: 1.5; }
+      .hero-pills { flex-direction: column; align-items: flex-start; gap: 7px; margin-bottom: 18px; }
+      .pill { font-size: 9.5px; }
+      .pill svg { width: 14px; height: 14px; }
+      .pill-divider { display: none; }
+      .hero-btns { flex-direction: column; gap: 10px; }
+      .btn-solid, .btn-outline { width: 100%; text-align: center; padding: 13px 20px; }
+      .circ-badge { display: none !important; }
+
+      /* Stats */
+      .stats-bar { flex-wrap: wrap; }
+      .stat { flex: 0 0 50%; padding: 20px 16px; border-left: none !important; }
+      .stat:nth-child(odd)  { border-right: 1px solid rgba(0,0,0,0.1); }
+      .stat:nth-child(1),
+      .stat:nth-child(2)    { border-bottom: 1px solid rgba(0,0,0,0.1); }
+      .stat:nth-child(3),
+      .stat:nth-child(4)    { border-bottom: 1px solid rgba(0,0,0,0.1); }
+      .stat:last-child      { flex: 0 0 100%; border-right: none; border-bottom: none; justify-content: flex-start; padding-left: 32px; }
+      .stat-num { font-size: 24px; }
+      .stat-ico { width: 32px; height: 32px; }
+
+      /* Bottom banner */
+      .banner-deco { display: none; }
+      .bottom-banner-text { font-size: 9px; letter-spacing: 2px; text-align: center; white-space: normal; }
+
+      /* Nosotros */
+      .nosotros { grid-template-columns: 1fr; }
+      .nosotros-img { min-height: 280px; display: block; }
+      .nosotros-img-badge { display: none; }
+      .nosotros-content { padding: 60px 24px; order: -1; }
+      .section-title { font-size: 34px; }
+      .values-grid { grid-template-columns: 1fr; gap: 20px; margin-bottom: 36px; }
+
+      /* Productos */
+      .productos { padding: 60px 0 48px; }
+      .productos-header { padding: 0 24px 36px; flex-direction: column; align-items: flex-start; gap: 12px; }
+      .products-grid { grid-template-columns: 1fr 1fr; }
+      .product-card { height: 300px; }
+      .product-name { font-size: 17px; }
+      .product-tag { font-size: 8px; }
+
+      /* Carta */
+      .carta { padding: 60px 20px; }
+      .carta-header { margin-bottom: 36px; }
+      .carta-grid { gap: 12px; }
+      .carta-item { flex: 0 0 calc(50% - 6px); border-radius: 12px; }
+      .carta-img { height: 130px; }
+      .carta-body { padding: 12px; }
+      .carta-name { font-size: 12px; }
+      .carta-price { font-size: 16px; }
+
+      /* Tiendas */
+      .tiendas { grid-template-columns: 1fr; }
+      .tiendas-panel { padding: 52px 24px 40px; justify-content: flex-start; }
+      .tiendas-panel .section-title { font-size: 30px; }
+      .store-list { margin-bottom: 28px; }
+      .tiendas-map-wrap { min-height: 320px; }
+      .tiendas-map-wrap iframe { position: static; height: 320px; width: 100%; display: block; }
+
+      /* Contacto */
+      .contacto { padding: 60px 24px; }
+      .contacto-inner { grid-template-columns: 1fr; gap: 48px; }
+      .form-row { grid-template-columns: 1fr; gap: 0; }
+
+      /* Footer */
+      .footer { padding: 48px 24px 0; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+      .footer-brand { grid-column: 1 / -1; }
+      .footer-bottom { flex-direction: column; gap: 12px; text-align: center; padding: 20px 0; }
+      .footer-legal { flex-wrap: wrap; justify-content: center; gap: 16px; }
+    }
+
+    /* ════════════════════════════════════════════════════════════════════
+       RESPONSIVE — SMALL MOBILE  max-width: 480px
+    ════════════════════════════════════════════════════════════════════ */
+    @media (max-width: 480px) {
+      .hero-headline { font-size: 32px; }
+      .products-grid { grid-template-columns: 1fr; }
+      .product-card { height: 260px; }
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ═══════════════════════════════════════════════════════════════════
+       LOADER SPLASH
+    ════════════════════════════════════════════════════════════════════ */
+    #loader {
+      position: fixed; inset: 0; z-index: 10000;
+      background: #0D1808;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      overflow: hidden; cursor: pointer;
+      transition: opacity 0.8s cubic-bezier(.4,0,.2,1), visibility 0.8s;
+    }
+    #loader::before {
+      content: '';
+      position: absolute; inset: 0; pointer-events: none;
+      background: radial-gradient(ellipse 65% 55% at 50% 48%,
+        rgba(85,100,46,0.28) 0%, transparent 70%);
+    }
+    #loader.fade-out { opacity: 0; visibility: hidden; pointer-events: none; }
+
+    /* Floating particles */
+    .ldr-p {
+      position: absolute; border-radius: 50%;
+      animation: ldrRise var(--d,3s) var(--dl,0s) ease-in infinite;
+    }
+    @keyframes ldrRise {
+      0%   { transform: translateY(0) scale(1);     opacity: 0; }
+      8%   { opacity: 1; }
+      80%  { opacity: 0.3; }
+      100% { transform: translateY(-110vh) scale(0.4); opacity: 0; }
+    }
+
+    /* Inner wrapper */
+    .ldr-inner {
+      display: flex; flex-direction: column;
+      align-items: center; gap: 20px;
+      position: relative; z-index: 1;
+    }
+
+    /* Logo */
+    .ldr-logo { text-align: center; animation: ldrSlideUp 0.7s 0.1s ease both; }
+    @keyframes ldrSlideUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .ldr-logo-s {
+      display: block;
+      font-family: 'Dancing Script', cursive; font-weight: 700;
+      font-size: clamp(76px, 17vw, 112px);
+      color: #DCC8A1; line-height: 1;
+      text-shadow:
+        0 0 90px rgba(157,192,64,0.4),
+        0 3px 40px rgba(0,0,0,0.55);
+    }
+    .ldr-logo-p {
+      display: block;
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(9px, 2vw, 11px); font-weight: 700;
+      letter-spacing: 7px; text-transform: uppercase;
+      color: rgba(220,200,161,0.4); margin-top: 8px;
+    }
+
+    /* Divider */
+    .ldr-divider {
+      display: flex; align-items: center; gap: 14px;
+      animation: ldrSlideUp 0.7s 0.25s ease both;
+    }
+    .ldr-divider-line {
+      width: 48px; height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(157,192,64,0.4));
+    }
+    .ldr-divider-line:last-child {
+      transform: scaleX(-1);
+    }
+    .ldr-divider svg {
+      width: 16px; height: 16px;
+      fill: none; stroke: rgba(157,192,64,0.6); stroke-width: 1.5;
+    }
+
+    /* Progress ring */
+    .ldr-ring-wrap {
+      position: relative; width: 96px; height: 96px;
+      animation: ldrSlideUp 0.7s 0.35s ease both;
+    }
+    .ldr-ring { width: 100%; height: 100%; transform: rotate(-90deg); overflow: visible; }
+    .ldr-ring-bg { fill: none; stroke: rgba(255,255,255,0.06); stroke-width: 5; }
+    .ldr-ring-fg {
+      fill: none; stroke: #9DC040; stroke-width: 5; stroke-linecap: round;
+      stroke-dasharray: 264; stroke-dashoffset: 264;
+      transition: stroke-dashoffset 0.08s linear;
+      filter: drop-shadow(0 0 5px rgba(157,192,64,0.75));
+    }
+    .ldr-pct {
+      position: absolute; inset: 0;
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 21px; font-weight: 800; color: #DCC8A1; letter-spacing: -1px;
+    }
+    .ldr-pct small { font-size: 10px; font-weight: 400; margin-top: 6px; margin-left: 1px; }
+
+    /* Tagline */
+    .ldr-tag {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 9px; font-weight: 500; letter-spacing: 3.5px;
+      text-transform: uppercase; color: rgba(220,200,161,0.3);
+      animation: ldrSlideUp 0.7s 0.5s ease both;
+    }
+
+    /* Skip hint */
+    .ldr-skip {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 10px; font-weight: 600; letter-spacing: 2px;
+      text-transform: uppercase;
+      color: rgba(157,192,64,0); transition: color 0.6s ease;
+      animation: ldrPulse 1.8s 0.2s ease-in-out infinite;
+    }
+    .ldr-skip.show { color: rgba(157,192,64,0.9); }
+    @keyframes ldrPulse {
+      0%, 100% { opacity: 0.55; }
+      50%       { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════════════
+       LOADER SPLASH — se elimina automáticamente al terminar de cargar
+  ════════════════════════════════════════════════════════════════════ -->
+  <div id="loader" role="presentation" aria-hidden="true">
+    <div class="ldr-inner">
+
+      <div class="ldr-logo">
+        <span class="ldr-logo-s">Q'Sabor</span>
+        <span class="ldr-logo-p">Panificados</span>
+      </div>
+
+      <div class="ldr-divider">
+        <span class="ldr-divider-line"></span>
+        <svg viewBox="0 0 24 24">
+          <path d="M12 2C8 2 5 6 5 10c0 5 7 12 7 12s7-7 7-12c0-4-3-8-7-8z"/>
+          <circle cx="12" cy="10" r="2.5"/>
+        </svg>
+        <span class="ldr-divider-line"></span>
+      </div>
+
+      <div class="ldr-ring-wrap">
+        <svg class="ldr-ring" viewBox="0 0 100 100">
+          <circle class="ldr-ring-bg" cx="50" cy="50" r="42"/>
+          <circle class="ldr-ring-fg" id="ldrRing" cx="50" cy="50" r="42"/>
+        </svg>
+        <div class="ldr-pct" id="ldrPct">0<small>%</small></div>
+      </div>
+
+      <p class="ldr-tag">Pan artesanal · Hecho con amor · Desde 2026</p>
+      <p class="ldr-skip" id="ldrSkip">Tocá para ingresar &rarr;</p>
+
+    </div>
+  </div>
+
+
+  <!-- ═══ NAVBAR ════════════════════════════════════════════════════════════ -->
+  <nav class="navbar" id="inicio">
+    <a href="#inicio" class="nav-logo">
+      <span class="nav-logo-script">Q'Sabor</span>
+      <span class="nav-logo-sub">Panificados</span>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#inicio"    class="active">Inicio</a></li>
+      <li><a href="#nosotros"  >Nosotros</a></li>
+      <li><a href="#productos" >Productos</a></li>
+      <li><a href="#carta"     >Carta</a></li>
+      <li><a href="#tiendas"   >Tiendas</a></li>
+      <li><a href="#contacto"  >Contacto</a></li>
+      <li class="nav-pedi-mobile"><a href="https://wa.me/543854766022?text=Hola!%20Quiero%20hacer%20un%20pedido%20%F0%9F%8D%9E" target="_blank" rel="noopener noreferrer">Pedí Online</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <button class="btn-pedi" onclick="window.open('https://wa.me/543854766022?text=Hola!%20Quiero%20hacer%20un%20pedido%20%F0%9F%8D%9E','_blank')">Pedí Online</button>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══ HERO ══════════════════════════════════════════════════════════════ -->
+  <section class="hero">
+    <!-- Video A: arranca reproduciendo -->
+    <video id="vidA" class="hero-video" autoplay muted playsinline
+      poster="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=1200&q=80&fit=crop">
+      <source src="hero.mp4" type="video/mp4">
+    </video>
+    <!-- Video B: standby, entra con fade cuando A está por terminar -->
+    <video id="vidB" class="hero-video" muted playsinline preload="auto"
+      style="opacity:0">
+      <source src="hero.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-headline">
+        Sabor que acompaña<br>
+        tu día,<br>
+        <span class="accent">todos los días.</span>
+      </h1>
+      <p class="hero-sub">Pan artesanal, café de especialidad y momentos<br>hechos con amor.</p>
+      <div class="hero-pills">
+        <div class="pill">
+          <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-8"/><path d="M12 14a3 3 0 0 0 3-3"/><path d="M12 14a3 3 0 0 1-3-3"/><path d="M12 9a3 3 0 0 0 3-3V3"/><path d="M12 9a3 3 0 0 1-3-3V3"/></svg>
+          100% Artesanal
+        </div>
+        <div class="pill-divider"></div>
+        <div class="pill">
+          <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+          Ingredientes Seleccionados
+        </div>
+        <div class="pill-divider"></div>
+        <div class="pill">
+          <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          Hecho con Amor
+        </div>
+      </div>
+      <div class="hero-btns">
+        <button class="btn-solid" onclick="document.getElementById('productos').scrollIntoView({behavior:'smooth'})">Conocé Nuestros Productos</button>
+        <button class="btn-outline" onclick="document.getElementById('tiendas').scrollIntoView({behavior:'smooth'})">Nuestras Tiendas</button>
+      </div>
+    </div>
+    <div class="circ-badge">
+      <svg class="cb-wheat cb-wheat-left" width="26" height="60" viewBox="0 0 26 60" fill="none">
+        <line x1="13" y1="55" x2="13" y2="8" stroke="rgba(255,255,255,0.65)" stroke-width="1.2"/>
+        <ellipse cx="13" cy="46" rx="6" ry="2.8" fill="rgba(255,255,255,0.55)" transform="rotate(-30 13 46)"/>
+        <ellipse cx="13" cy="37" rx="6" ry="2.8" fill="rgba(255,255,255,0.55)" transform="rotate(-25 13 37)"/>
+        <ellipse cx="13" cy="28" rx="6" ry="2.8" fill="rgba(255,255,255,0.55)" transform="rotate(-20 13 28)"/>
+        <ellipse cx="13" cy="19" rx="5" ry="2.5" fill="rgba(255,255,255,0.50)" transform="rotate(-15 13 19)"/>
+        <ellipse cx="13" cy="11" rx="4" ry="2"   fill="rgba(255,255,255,0.45)" transform="rotate(-10 13 11)"/>
+      </svg>
+      <svg class="cb-wheat cb-wheat-right" width="26" height="60" viewBox="0 0 26 60" fill="none">
+        <line x1="13" y1="55" x2="13" y2="8" stroke="rgba(255,255,255,0.65)" stroke-width="1.2"/>
+        <ellipse cx="13" cy="46" rx="6" ry="2.8" fill="rgba(255,255,255,0.55)" transform="rotate(-30 13 46)"/>
+        <ellipse cx="13" cy="37" rx="6" ry="2.8" fill="rgba(255,255,255,0.55)" transform="rotate(-25 13 37)"/>
+        <ellipse cx="13" cy="28" rx="6" ry="2.8" fill="rgba(255,255,255,0.55)" transform="rotate(-20 13 28)"/>
+        <ellipse cx="13" cy="19" rx="5" ry="2.5" fill="rgba(255,255,255,0.50)" transform="rotate(-15 13 19)"/>
+        <ellipse cx="13" cy="11" rx="4" ry="2"   fill="rgba(255,255,255,0.45)" transform="rotate(-10 13 11)"/>
+      </svg>
+      <div class="circ-badge-ring">
+        <span class="cb-top">Pan Recién</span>
+        <span class="cb-big">TODOS</span>
+        <span class="cb-mid">LOS DÍAS</span>
+        <span class="cb-bottom">Horneado</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ STATS BAR ══════════════════════════════════════════════════════════ -->
+  <section class="stats-bar">
+    <div class="stat">
+      <svg class="stat-ico" viewBox="0 0 24 24" fill="none" stroke="#55642E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>
+      </svg>
+      <div class="stat-info"><span class="stat-num">Frías</span><span class="stat-lbl">Santiago del Estero</span><span class="stat-sub">Alvear y Las Heras</span></div>
+    </div>
+    <div class="stat">
+      <svg class="stat-ico" viewBox="0 0 24 24" fill="none" stroke="#55642E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M18 7c0-3.31-2.69-6-6-6S6 3.69 6 7c-1.66.55-3 2.09-3 4v2h18V11c0-1.91-1.34-3.45-3-4z"/>
+        <path d="M3 13v7a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/>
+        <line x1="9" y1="13" x2="9" y2="19"/><line x1="15" y1="13" x2="15" y2="19"/>
+      </svg>
+      <div class="stat-info"><span class="stat-num">+20</span><span class="stat-lbl">Productos</span><span class="stat-sub">artesanales PALAU</span></div>
+    </div>
+    <div class="stat">
+      <svg class="stat-ico" viewBox="0 0 24 24" fill="none" stroke="#55642E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M17 8h1a4 4 0 0 1 0 8h-1"/>
+        <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8z"/>
+        <line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/>
+      </svg>
+      <div class="stat-info"><span class="stat-num">Perla</span><span class="stat-lbl">Negra</span><span class="stat-sub">Café de especialidad</span></div>
+    </div>
+    <div class="stat">
+      <svg class="stat-ico" viewBox="0 0 24 24" fill="none" stroke="#55642E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+      </svg>
+      <div class="stat-info"><span class="stat-num">8–12</span><span class="stat-lbl">y 17 a 22 hs</span><span class="stat-sub">Lun a Sáb</span></div>
+    </div>
+    <div class="stat">
+      <svg class="stat-ico" viewBox="0 0 24 24" fill="none" stroke="#55642E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+      </svg>
+      <div class="stat-info"><span class="stat-num">100%</span><span class="stat-lbl">Artesanal</span><span class="stat-sub">Horneado todos los días</span></div>
+    </div>
+  </section>
+
+  <!-- ═══ BOTTOM BANNER ════════════════════════════════════════════════════ -->
+  <div class="bottom-banner">
+    <svg class="banner-deco" width="96" height="20" viewBox="0 0 96 20" fill="none">
+      <line x1="96" y1="10" x2="52" y2="10" stroke="#DCC8A1" stroke-width="1" opacity="0.65"/>
+      <ellipse cx="47" cy="7"  rx="5.5" ry="2.3" fill="#DCC8A1" opacity="0.65" transform="rotate(-18 47 7)"/>
+      <ellipse cx="47" cy="13" rx="5.5" ry="2.3" fill="#DCC8A1" opacity="0.65" transform="rotate(18 47 13)"/>
+      <ellipse cx="33" cy="7"  rx="5.5" ry="2.3" fill="#DCC8A1" opacity="0.65" transform="rotate(-13 33 7)"/>
+      <ellipse cx="33" cy="13" rx="5.5" ry="2.3" fill="#DCC8A1" opacity="0.65" transform="rotate(13 33 13)"/>
+      <ellipse cx="19" cy="7"  rx="5"   ry="2"   fill="#DCC8A1" opacity="0.60" transform="rotate(-8 19 7)"/>
+      <ellipse cx="19" cy="13" rx="5"   ry="2"   fill="#DCC8A1" opacity="0.60" transform="rotate(8 19 13)"/>
+      <ellipse cx="7"  cy="10" rx="4"   ry="1.8" fill="#DCC8A1" opacity="0.55"/>
+    </svg>
+    <span class="bottom-banner-text">Q'Sabor, más que pan. Momentos que saben bien.</span>
+    <svg class="banner-deco" width="96" height="20" viewBox="0 0 96 20" fill="none" style="transform:scaleX(-1)">
+      <line x1="96" y1="10" x2="52" y2="10" stroke="#DCC8A1" stroke-width="1" opacity="0.65"/>
+      <ellipse cx="47" cy="7"  rx="5.5" ry="2.3" fill="#DCC8A1" opacity="0.65" transform="rotate(-18 47 7)"/>
+      <ellipse cx="47" cy="13" rx="5.5" ry="2.3" fill="#DCC8A1" opacity="0.65" transform="rotate(18 47 13)"/>
+      <ellipse cx="33" cy="7"  rx="5.5" ry="2.3" fill="#DCC8A1" opacity="0.65" transform="rotate(-13 33 7)"/>
+      <ellipse cx="33" cy="13" rx="5.5" ry="2.3" fill="#DCC8A1" opacity="0.65" transform="rotate(13 33 13)"/>
+      <ellipse cx="19" cy="7"  rx="5"   ry="2"   fill="#DCC8A1" opacity="0.60" transform="rotate(-8 19 7)"/>
+      <ellipse cx="19" cy="13" rx="5"   ry="2"   fill="#DCC8A1" opacity="0.60" transform="rotate(8 19 13)"/>
+      <ellipse cx="7"  cy="10" rx="4"   ry="1.8" fill="#DCC8A1" opacity="0.55"/>
+    </svg>
+  </div>
+
+  <!-- ═══ NOSOTROS ══════════════════════════════════════════════════════════ -->
+  <section id="nosotros" class="nosotros">
+    <div class="nosotros-content reveal">
+      <span class="section-tag">Quiénes Somos</span>
+      <h2 class="section-title">Más que una panadería,<br>un <span class="accent">lugar de encuentro.</span></h2>
+      <p class="section-subtitle" style="margin-bottom:48px">Nacimos en Frías, Santiago del Estero, con una idea simple: traer productos de calidad real a nuestra comunidad. Trabajamos con productos exclusivos <strong>PALAU</strong> y el café de especialidad <strong>Perla Negra</strong> para que cada visita sea una experiencia que valga la pena.</p>
+      <div class="values-grid">
+        <div class="value-item">
+          <div class="value-icon"><svg stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+          <div class="value-text"><h4>Productos PALAU</h4><p>Marca exclusiva artesanal, con recetas únicas y sin conservantes.</p></div>
+        </div>
+        <div class="value-item">
+          <div class="value-icon"><svg stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg></div>
+          <div class="value-text"><h4>Café Perla Negra</h4><p>Café de especialidad seleccionado para el paladar más exigente.</p></div>
+        </div>
+        <div class="value-item">
+          <div class="value-icon"><svg stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></div>
+          <div class="value-text"><h4>Ingredientes Naturales</h4><p>Sin aditivos ni preservantes. Solo lo que la naturaleza da.</p></div>
+        </div>
+        <div class="value-item">
+          <div class="value-icon"><svg stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 22v-8"/><path d="M12 14a3 3 0 0 0 3-3"/><path d="M12 14a3 3 0 0 1-3-3"/><path d="M12 9a3 3 0 0 0 3-3V3"/><path d="M12 9a3 3 0 0 1-3-3V3"/></svg></div>
+          <div class="value-text"><h4>Horneado Diario</h4><p>Todo se hornea fresco cada día. La frescura no es opcional.</p></div>
+        </div>
+      </div>
+      <a href="#carta" class="btn-verde">Ver Nuestra Carta</a>
+    </div>
+    <div class="nosotros-img" style="background-image:url('img/local.png')">
+      <div class="nosotros-img-badge">
+        <span>Desde</span><strong>2026</strong>
+        <span style="font-size:10px;letter-spacing:1px;margin-top:4px">Frías, Sgo. del Estero</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PRODUCTOS ═════════════════════════════════════════════════════════ -->
+  <section id="productos" class="productos">
+    <div class="productos-header reveal">
+      <div>
+        <span class="section-tag">Lo que hacemos</span>
+        <h2 class="section-title">Nuestros<br>Productos</h2>
+      </div>
+      <p class="section-subtitle">Productos PALAU exclusivos,<br>horneados todos los días.</p>
+    </div>
+    <div class="products-grid">
+      <div class="product-card">
+        <div class="product-card-bg" style="background-image:url('img/productos/alfajor de maicena grande 1500 cada uno.jpeg')"></div>
+        <div class="product-card-overlay"></div>
+        <div class="product-card-content">
+          <p class="product-tag">Clásico argentino</p>
+          <h3 class="product-name">Alfajores<br>de Maicena</h3>
+          <p class="product-desc">Rellenos con dulce de leche y rebozados con azúcar. El clásico que nunca falla.</p>
+          <a href="#carta" class="product-link">Ver carta <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-bg" style="background-image:url('img/productos/chipá 3000 los 100gr.jpeg')"></div>
+        <div class="product-card-overlay"></div>
+        <div class="product-card-content">
+          <p class="product-tag">Especialidad regional</p>
+          <h3 class="product-name">Chipá<br>Artesanal</h3>
+          <p class="product-desc">La receta santiagueña de siempre. Crujiente por fuera, suave y esponjoso por dentro.</p>
+          <a href="#carta" class="product-link">Ver carta <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-bg" style="background-image:url('img/productos/bizcocho con miel 1300 100gr.jpeg')"></div>
+        <div class="product-card-overlay"></div>
+        <div class="product-card-content">
+          <p class="product-tag">Para el mate</p>
+          <h3 class="product-name">Bizcochitos<br>y Galletitas</h3>
+          <p class="product-desc">Con grasa, con miel o con salvado. El compañero ideal de tu mate de las tardes.</p>
+          <a href="#carta" class="product-link">Ver carta <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-bg" style="background-image:url('img/productos/cupcakes 600 cada uno.jpeg')"></div>
+        <div class="product-card-overlay"></div>
+        <div class="product-card-content">
+          <p class="product-tag">Dulces especiales</p>
+          <h3 class="product-name">Cupcakes<br>y Especiales</h3>
+          <p class="product-desc">Cupcakes, cañonsitos con dulce de leche y más sorpresas. Algo dulce siempre hay.</p>
+          <a href="#carta" class="product-link">Ver carta <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CARTA COMPLETA ═══════════════════════════════════════════════════ -->
+  <section id="carta" class="carta">
+    <div class="carta-header reveal">
+      <span class="section-tag">Productos PALAU</span>
+      <h2 class="section-title">Nuestra <span class="accent">Carta</span></h2>
+      <p class="section-subtitle">Todo artesanal, horneado fresco cada día. Consultá por pedidos especiales vía WhatsApp.</p>
+    </div>
+
+    <!-- Bizcochitos y Galletitas -->
+    <div class="carta-cat">
+      <button class="carta-cat-btn open" aria-expanded="true">
+        <span class="carta-cat-dot"></span>
+        <span class="carta-cat-label">Bizcochitos y Galletitas</span>
+        <span class="carta-cat-count">9 productos</span>
+        <svg class="carta-cat-arrow" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="carta-cat-body open">
+      <div class="carta-cat-body-inner">
+      <div class="carta-grid">
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/bizcocho con grasa 1000 por 100gr.jpeg')"></div>
+          <div class="carta-body">
+            <p class="carta-name">Bizcocho con Grasa</p>
+            <div class="carta-price-row"><span class="carta-price">$1.000</span><span class="carta-unit">/ 100gr</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20pedir%20Bizcocho%20con%20Grasa%20de%20Q'Sabor%20%F0%9F%8D%9E" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Pedir</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/bizcocho con miel 1300 100gr.jpeg')"></div>
+          <div class="carta-body">
+            <p class="carta-name">Bizcocho con Miel</p>
+            <div class="carta-price-row"><span class="carta-price">$1.300</span><span class="carta-unit">/ 100gr</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20pedir%20Bizcocho%20con%20Miel%20de%20Q'Sabor%20%F0%9F%8D%9E" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Pedir</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/babyscuit 1400 por 100gr.jpeg'); background-position: center 65%"></div>
+          <div class="carta-body">
+            <p class="carta-name">Babyscuit</p>
+            <div class="carta-price-row"><span class="carta-price">$1.400</span><span class="carta-unit">/ 100gr</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20pedir%20Babyscuit%20de%20Q'Sabor%20%F0%9F%8D%9E" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Pedir</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/carioca 1900 por 100gr.jpeg'); background-position: center 75%"></div>
+          <div class="carta-body">
+            <p class="carta-name">Carioca</p>
+            <div class="carta-price-row"><span class="carta-price">$1.900</span><span class="carta-unit">/ 100gr</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20pedir%20Carioca%20de%20Q'Sabor%20%F0%9F%8D%9E" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Pedir</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/marinera de agua 1000 los 100gr.jpeg')"></div>
+          <div class="carta-body">
+            <p class="carta-name">Marinera de Agua</p>
+            <div class="carta-price-row"><span class="carta-price">$1.000</span><span class="carta-unit">/ 100gr</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20pedir%20Marinera%20de%20Q'Sabor%20%F0%9F%8D%9E" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Pedir</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/marineras con sal 1000 los 100gr.jpeg')"></div>
+          <div class="carta-body">
+            <p class="carta-name">Marineras con Sal</p>
+            <div class="carta-price-row"><span class="carta-price">$1.000</span><span class="carta-unit">/ 100gr</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20pedir%20Marineras%20con%20Sal%20de%20Q'Sabor%20%F0%9F%8D%9E" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Pedir</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/marineras con semillas 1200 los 100gr.jpeg')"></div>
+          <div class="carta-body">
+            <p class="carta-name">Marineras con Semillas</p>
+            <div class="carta-price-row"><span class="carta-price">$1.200</span><span class="carta-unit">/ 100gr</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20pedir%20Marineras%20con%20Semillas%20de%20Q'Sabor%20%F0%9F%8D%9E" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Pedir</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/pepas 1400 los 100gr.jpeg')"></div>
+          <div class="carta-body">
+            <p class="carta-name">Pepas</p>
+            <div class="carta-price-row"><span class="carta-price">$1.400</span><span class="carta-unit">/ 100gr</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20pedir%20Pepas%20de%20Q'Sabor%20%F0%9F%8D%9E" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Pedir</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/rosquillas 1400 los 100gr.jpeg'); background-position: center 60%"></div>
+          <div class="carta-body">
+            <p class="carta-name">Rosquillas</p>
+            <div class="carta-price-row"><span class="carta-price">$1.400</span><span class="carta-unit">/ 100gr</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20pedir%20Rosquillas%20de%20Q'Sabor%20%F0%9F%8D%9E" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Pedir</a>
+          </div>
+        </div>
+      </div>
+      </div><!-- /carta-cat-body-inner -->
+      </div><!-- /carta-cat-body -->
+    </div><!-- /carta-cat -->
+
+    <!-- Alfajores -->
+    <div class="carta-cat">
+      <button class="carta-cat-btn" aria-expanded="false">
+        <span class="carta-cat-dot"></span>
+        <span class="carta-cat-label">Alfajores</span>
+        <span class="carta-cat-count">2 productos</span>
+        <svg class="carta-cat-arrow" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="carta-cat-body">
+      <div class="carta-cat-body-inner">
+      <div class="carta-grid">
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/alfajor de maicena grande 1500 cada uno.jpeg'); background-position: 40% 65%"></div>
+          <div class="carta-body">
+            <p class="carta-name">Alfajor de Maicena Grande</p>
+            <div class="carta-price-row"><span class="carta-price">$1.500</span><span class="carta-unit">c/u</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20pedir%20Alfajor%20de%20Maicena%20de%20Q'Sabor%20%F0%9F%8D%9E" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Pedir</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/alfajores de maicena 2000 los 100gr.jpeg'); background-position: center 75%"></div>
+          <div class="carta-body">
+            <p class="carta-name">Alfajores de Maicena</p>
+            <div class="carta-price-row"><span class="carta-price">$2.000</span><span class="carta-unit">/ 100gr</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20pedir%20Alfajores%20de%20Maicena%20de%20Q'Sabor%20%F0%9F%8D%9E" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Pedir</a>
+          </div>
+        </div>
+      </div>
+      </div><!-- /carta-cat-body-inner -->
+      </div><!-- /carta-cat-body -->
+    </div><!-- /carta-cat -->
+
+    <!-- Chipá y Masas -->
+    <div class="carta-cat">
+      <button class="carta-cat-btn" aria-expanded="false">
+        <span class="carta-cat-dot"></span>
+        <span class="carta-cat-label">Chipá y Masas</span>
+        <span class="carta-cat-count">2 productos</span>
+        <svg class="carta-cat-arrow" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="carta-cat-body">
+      <div class="carta-cat-body-inner">
+      <div class="carta-grid">
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/chipá 3000 los 100gr.jpeg')"></div>
+          <div class="carta-body">
+            <p class="carta-name">Chipá</p>
+            <div class="carta-price-row"><span class="carta-price">$3.000</span><span class="carta-unit">/ 100gr</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20pedir%20Chip%C3%A1%20de%20Q'Sabor%20%F0%9F%8D%9E" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Pedir</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/chipaquitos de grasa 600 cada uno.jpeg')"></div>
+          <div class="carta-body">
+            <p class="carta-name">Chipaquitos de Grasa</p>
+            <div class="carta-price-row"><span class="carta-price">$600</span><span class="carta-unit">c/u</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20pedir%20Chipaquitos%20de%20Q'Sabor%20%F0%9F%8D%9E" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Pedir</a>
+          </div>
+        </div>
+      </div>
+      </div><!-- /carta-cat-body-inner -->
+      </div><!-- /carta-cat-body -->
+    </div><!-- /carta-cat -->
+
+    <!-- Grisines y Palitos -->
+    <div class="carta-cat">
+      <button class="carta-cat-btn" aria-expanded="false">
+        <span class="carta-cat-dot"></span>
+        <span class="carta-cat-label">Grisines y Palitos</span>
+        <span class="carta-cat-count">3 productos</span>
+        <svg class="carta-cat-arrow" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="carta-cat-body">
+      <div class="carta-cat-body-inner">
+      <div class="carta-grid">
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/grisines 1100 los 100gr.jpeg')"></div>
+          <div class="carta-body">
+            <p class="carta-name">Grisines</p>
+            <div class="carta-price-row"><span class="carta-price">$1.100</span><span class="carta-unit">/ 100gr</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20pedir%20Grisines%20de%20Q'Sabor%20%F0%9F%8D%9E" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Pedir</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/grisin con salvado 1100 por 100 gr.jpeg')"></div>
+          <div class="carta-body">
+            <p class="carta-name">Grisín con Salvado</p>
+            <div class="carta-price-row"><span class="carta-price">$1.100</span><span class="carta-unit">/ 100gr</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20pedir%20Gris%C3%ADn%20con%20Salvado%20de%20Q'Sabor%20%F0%9F%8D%9E" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Pedir</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/palitos hojaldrados 1400 los 100gr.jpeg')"></div>
+          <div class="carta-body">
+            <p class="carta-name">Palitos Hojaldrados</p>
+            <div class="carta-price-row"><span class="carta-price">$1.400</span><span class="carta-unit">/ 100gr</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20pedir%20Palitos%20Hojaldrados%20de%20Q'Sabor%20%F0%9F%8D%9E" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Pedir</a>
+          </div>
+        </div>
+      </div>
+      </div><!-- /carta-cat-body-inner -->
+      </div><!-- /carta-cat-body -->
+    </div><!-- /carta-cat -->
+
+    <!-- Panadería y Especiales -->
+    <div class="carta-cat">
+      <button class="carta-cat-btn" aria-expanded="false">
+        <span class="carta-cat-dot"></span>
+        <span class="carta-cat-label">Panadería y Especiales</span>
+        <span class="carta-cat-count">5 productos</span>
+        <svg class="carta-cat-arrow" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="carta-cat-body">
+      <div class="carta-cat-body-inner">
+      <div class="carta-grid">
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/criollo alto 400 cada uno.jpeg')"></div>
+          <div class="carta-body">
+            <p class="carta-name">Criollo Alto</p>
+            <div class="carta-price-row"><span class="carta-price">$400</span><span class="carta-unit">c/u</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20pedir%20Criollo%20Alto%20de%20Q'Sabor%20%F0%9F%8D%9E" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Pedir</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/factura 600 cada una.jpeg')"></div>
+          <div class="carta-body">
+            <p class="carta-name">Factura</p>
+            <div class="carta-price-row"><span class="carta-price">$600</span><span class="carta-unit">c/u</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20pedir%20Facturas%20de%20Q'Sabor%20%F0%9F%8D%9E" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Pedir</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/tucumanas 400 cada una.jpeg'); background-position: center 45%"></div>
+          <div class="carta-body">
+            <p class="carta-name">Tucumanas</p>
+            <div class="carta-price-row"><span class="carta-price">$400</span><span class="carta-unit">c/u</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20pedir%20Tucumanas%20de%20Q'Sabor%20%F0%9F%8D%9E" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Pedir</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/cañonsitos con dulce de leche 2000 cada uno.jpeg'); background-position: center 65%"></div>
+          <div class="carta-body">
+            <p class="carta-name">Cañonsitos con Dulce de Leche</p>
+            <div class="carta-price-row"><span class="carta-price">$2.000</span><span class="carta-unit">c/u</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20pedir%20Ca%C3%B1onsitos%20de%20Q'Sabor%20%F0%9F%8D%9E" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Pedir</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/cupcakes 600 cada uno.jpeg'); background-position: center 70%"></div>
+          <div class="carta-body">
+            <p class="carta-name">Cupcakes</p>
+            <div class="carta-price-row"><span class="carta-price">$600</span><span class="carta-unit">c/u</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20pedir%20Cupcakes%20de%20Q'Sabor%20%F0%9F%8D%9E" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Pedir</a>
+          </div>
+        </div>
+      </div>
+      </div><!-- /carta-cat-body-inner -->
+      </div><!-- /carta-cat-body -->
+    </div><!-- /carta-cat -->
+
+    <!-- Repostería -->
+    <div class="carta-cat">
+      <button class="carta-cat-btn" aria-expanded="false">
+        <span class="carta-cat-dot"></span>
+        <span class="carta-cat-label">Repostería</span>
+        <span class="carta-cat-count">3 productos</span>
+        <svg class="carta-cat-arrow" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="carta-cat-body">
+      <div class="carta-cat-body-inner">
+      <div class="carta-grid">
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/lemon pie.jpeg'); background-position: center 60%"></div>
+          <div class="carta-body">
+            <p class="carta-name">Lemon Pie</p>
+            <div class="carta-price-row"><span class="carta-price">Consultar</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20consultar%20por%20el%20Lemon%20Pie%20de%20Q'Sabor%20%F0%9F%8D%B0" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Consultar</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/markise.jpeg'); background-position: center 50%"></div>
+          <div class="carta-body">
+            <p class="carta-name">Markise</p>
+            <div class="carta-price-row"><span class="carta-price">Consultar</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20consultar%20por%20la%20Marquise%20de%20Q'Sabor%20%F0%9F%8D%B0" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Consultar</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/trufas de chocolate.jpeg'); background-position: center 50%"></div>
+          <div class="carta-body">
+            <p class="carta-name">Trufas de Chocolate</p>
+            <div class="carta-price-row"><span class="carta-price">Consultar</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20consultar%20por%20las%20Trufas%20de%20Q'Sabor%20%F0%9F%8D%AB" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Consultar</a>
+          </div>
+        </div>
+      </div>
+      </div><!-- /carta-cat-body-inner -->
+      </div><!-- /carta-cat-body -->
+    </div><!-- /carta-cat -->
+
+    <!-- Ficco Gourmet -->
+    <div class="carta-cat">
+      <button class="carta-cat-btn" aria-expanded="false">
+        <span class="carta-cat-dot"></span>
+        <span class="carta-cat-label">Ficco Gourmet</span>
+        <span class="carta-cat-count">9 productos</span>
+        <svg class="carta-cat-arrow" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="carta-cat-body">
+      <div class="carta-cat-body-inner">
+      <div class="carta-grid">
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/ficco gourmet alfajor chocolate blanco.jpeg')"></div>
+          <div class="carta-body">
+            <p class="carta-name">Alfajor Chocolate Blanco</p>
+            <div class="carta-price-row"><span class="carta-price">Consultar</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20consultar%20por%20el%20Alfajor%20Chocolate%20Blanco%20Ficco%20Gourmet%20de%20Q'Sabor" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Consultar</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/ficco gourmet alfajor de chocolate negro.jpeg')"></div>
+          <div class="carta-body">
+            <p class="carta-name">Alfajor Chocolate Negro</p>
+            <div class="carta-price-row"><span class="carta-price">Consultar</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20consultar%20por%20el%20Alfajor%20Chocolate%20Negro%20Ficco%20Gourmet%20de%20Q'Sabor" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Consultar</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/ficco gourmet bizcochos salados.jpeg')"></div>
+          <div class="carta-body">
+            <p class="carta-name">Bizcochos Salados</p>
+            <div class="carta-price-row"><span class="carta-price">Consultar</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20consultar%20por%20los%20Bizcochos%20Salados%20Ficco%20Gourmet%20de%20Q'Sabor" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Consultar</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/ficco gourmet cookies.jpeg')"></div>
+          <div class="carta-body">
+            <p class="carta-name">Cookies</p>
+            <div class="carta-price-row"><span class="carta-price">Consultar</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20consultar%20por%20las%20Cookies%20Ficco%20Gourmet%20de%20Q'Sabor" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Consultar</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/ficco gourmet donas.jpeg')"></div>
+          <div class="carta-body">
+            <p class="carta-name">Donas</p>
+            <div class="carta-price-row"><span class="carta-price">Consultar</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20consultar%20por%20las%20Donas%20Ficco%20Gourmet%20de%20Q'Sabor" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Consultar</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/ficco gourmet mini budin.jpeg')"></div>
+          <div class="carta-body">
+            <p class="carta-name">Mini Budín</p>
+            <div class="carta-price-row"><span class="carta-price">Consultar</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20consultar%20por%20el%20Mini%20Bud%C3%ADn%20Ficco%20Gourmet%20de%20Q'Sabor" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Consultar</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/ficco gourmet pepitas.jpeg')"></div>
+          <div class="carta-body">
+            <p class="carta-name">Pepitas Ficco</p>
+            <div class="carta-price-row"><span class="carta-price">Consultar</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20consultar%20por%20las%20Pepitas%20Ficco%20Gourmet%20de%20Q'Sabor" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Consultar</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/ficco gourmet tarta de coco.jpeg')"></div>
+          <div class="carta-body">
+            <p class="carta-name">Tarta de Coco</p>
+            <div class="carta-price-row"><span class="carta-price">Consultar</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20consultar%20por%20la%20Tarta%20de%20Coco%20Ficco%20Gourmet%20de%20Q'Sabor" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Consultar</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/ficco gourmet dona.jpeg')"></div>
+          <div class="carta-body">
+            <p class="carta-name">Dona</p>
+            <div class="carta-price-row"><span class="carta-price">Consultar</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20consultar%20por%20la%20Dona%20Ficco%20Gourmet%20de%20Q'Sabor" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Consultar</a>
+          </div>
+        </div>
+      </div>
+      </div><!-- /carta-cat-body-inner -->
+      </div><!-- /carta-cat-body -->
+    </div><!-- /carta-cat -->
+
+    <!-- Jugos Naturales -->
+    <div class="carta-cat">
+      <button class="carta-cat-btn" aria-expanded="false">
+        <span class="carta-cat-dot"></span>
+        <span class="carta-cat-label">Jugos Naturales</span>
+        <span class="carta-cat-count">7 productos</span>
+        <svg class="carta-cat-arrow" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="carta-cat-body">
+      <div class="carta-cat-body-inner">
+      <div class="carta-grid">
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/jugo natural kombucha frutos rojos.jpeg'); background-position: center 40%"></div>
+          <div class="carta-body">
+            <p class="carta-name">Kombucha Frutos Rojos</p>
+            <div class="carta-price-row"><span class="carta-price">Consultar</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20consultar%20por%20el%20Jugo%20Natural%20Kombucha%20Frutos%20Rojos%20de%20Q'Sabor%20%F0%9F%8D%93" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Consultar</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/jugo natural kombucha.jpeg'); background-position: center 40%"></div>
+          <div class="carta-body">
+            <p class="carta-name">Kombucha</p>
+            <div class="carta-price-row"><span class="carta-price">Consultar</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20consultar%20por%20el%20Jugo%20Natural%20Kombucha%20de%20Q'Sabor%20%F0%9F%8D%B5" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Consultar</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/jugo natural sonder.jpeg'); background-position: center 40%"></div>
+          <div class="carta-body">
+            <p class="carta-name">Sonder</p>
+            <div class="carta-price-row"><span class="carta-price">Consultar</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20consultar%20por%20el%20Jugo%20Natural%20Sonder%20de%20Q'Sabor%20%F0%9F%8D%B9" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Consultar</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/jugo natural sonder activa.jpeg'); background-position: center 40%"></div>
+          <div class="carta-body">
+            <p class="carta-name">Sonder Activa</p>
+            <div class="carta-price-row"><span class="carta-price">Consultar</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20consultar%20por%20el%20Jugo%20Natural%20Sonder%20Activa%20de%20Q'Sabor" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Consultar</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/jugo natural sonder protege.jpeg'); background-position: center 40%"></div>
+          <div class="carta-body">
+            <p class="carta-name">Sonder Protege</p>
+            <div class="carta-price-row"><span class="carta-price">Consultar</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20consultar%20por%20el%20Jugo%20Natural%20Sonder%20Protege%20de%20Q'Sabor" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Consultar</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/jugo natural sonder repara.jpeg'); background-position: center 40%"></div>
+          <div class="carta-body">
+            <p class="carta-name">Sonder Repara</p>
+            <div class="carta-price-row"><span class="carta-price">Consultar</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20consultar%20por%20el%20Jugo%20Natural%20Sonder%20Repara%20de%20Q'Sabor" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Consultar</a>
+          </div>
+        </div>
+        <div class="carta-item">
+          <div class="carta-img" style="background-image:url('img/productos/jugo natural agua de fruta.jpeg'); background-position: center 40%"></div>
+          <div class="carta-body">
+            <p class="carta-name">Agua de Fruta</p>
+            <div class="carta-price-row"><span class="carta-price">Consultar</span></div>
+            <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20consultar%20por%20el%20Agua%20de%20Fruta%20de%20Q'Sabor%20%F0%9F%8D%B9" target="_blank" rel="noopener noreferrer" class="carta-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Consultar</a>
+          </div>
+        </div>
+      </div>
+      </div><!-- /carta-cat-body-inner -->
+      </div><!-- /carta-cat-body -->
+    </div><!-- /carta-cat -->
+
+  </section>
+
+  <!-- ═══ DELIVERY BANNER ══════════════════════════════════════════════════ -->
+  <div class="delivery-banner">
+    <div class="delivery-inner">
+      <div class="delivery-icon">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 5v3h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/>
+        </svg>
+      </div>
+      <div class="delivery-text">
+        <strong>Hacemos Delivery</strong>
+        <span>Pedí desde casa y te lo llevamos a tu puerta · Frías y alrededores</span>
+      </div>
+      <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20hacer%20un%20pedido%20con%20delivery%20%F0%9F%9A%97" target="_blank" rel="noopener noreferrer" class="btn-delivery">
+        Pedir con delivery
+      </a>
+    </div>
+  </div>
+
+  <!-- ═══ TIENDAS + GOOGLE MAPS ════════════════════════════════════════════ -->
+  <section id="tiendas" class="tiendas">
+    <div class="tiendas-panel reveal">
+      <span class="section-tag">Encontranos</span>
+      <h2 class="section-title">Nuestro <span class="accent">Local</span></h2>
+      <p class="section-subtitle">Pan artesanal recién horneado en el corazón de Frías, Santiago del Estero.</p>
+
+      <div class="store-list">
+        <div class="store-item store-item--featured">
+          <div class="store-pin"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg></div>
+          <div class="store-info">
+            <p class="store-name">Q'Sabor — Frías</p>
+            <p class="store-addr">Esquina Alvear y Las Heras, Frías, Santiago del Estero</p>
+            <p class="store-hrs">Lun–Dom: 8:00 – 12:00 y 17:00 – 22:00</p>
+          </div>
+          <a href="https://maps.google.com/?q=-28.632011,-65.1317842" target="_blank" rel="noopener noreferrer" class="store-link">Ver →</a>
+        </div>
+      </div>
+
+      <button class="btn-tiendas" onclick="window.open('https://maps.google.com/?q=-28.632011,-65.1317842','_blank')">
+        Cómo llegar
+      </button>
+    </div>
+
+    <div class="tiendas-map-wrap">
+      <iframe
+        src="https://maps.google.com/maps?q=-28.632011,-65.1317842&z=17&output=embed"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Ubicación Q'Sabor Panificados — Frías, Santiago del Estero">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACTO ══════════════════════════════════════════════════════════ -->
+  <section id="contacto" class="contacto">
+    <div class="contacto-inner reveal">
+      <div class="contacto-form">
+        <span class="section-tag">Escribinos</span>
+        <h2 class="section-title">Hablemos.</h2>
+        <p class="section-subtitle" style="margin-bottom:40px">¿Tenés un pedido especial o alguna consulta? Escribinos por WhatsApp y te respondemos a la brevedad.</p>
+        <form onsubmit="contactoWA(event)">
+          <div class="form-row">
+            <div class="form-group"><label class="form-label">Nombre</label><input type="text" id="ctcNombre" class="form-input" placeholder="Tu nombre completo"></div>
+            <div class="form-group"><label class="form-label">Teléfono (opcional)</label><input type="tel" class="form-input" placeholder="+54 385 000-0000"></div>
+          </div>
+          <div class="form-group"><label class="form-label">Mensaje</label><textarea id="ctcMsg" class="form-textarea form-input" placeholder="Contanos en qué podemos ayudarte..."></textarea></div>
+          <div><button type="submit" class="btn-verde">Enviar por WhatsApp</button></div>
+        </form>
+      </div>
+      <div class="contacto-info">
+        <span class="section-tag">Información</span>
+        <div class="info-block">
+          <h4>Contacto directo</h4>
+          <a href="https://wa.me/543854766022" target="_blank" rel="noopener noreferrer">+54 385 476-6022</a>
+          <a href="https://www.instagram.com/qsabor_panaderia/" target="_blank" rel="noopener noreferrer">@qsabor_panaderia</a>
+          <a href="https://www.tiktok.com/@qsabor_panaderia" target="_blank" rel="noopener noreferrer">@qsabor_panaderia (TikTok)</a>
+        </div>
+        <div class="info-block">
+          <h4>Horarios</h4>
+          <div class="horarios-grid">
+            <div class="horario-row"><span class="dia">Mañana</span><span class="hrs">8:00 – 12:00</span></div>
+            <div class="horario-row"><span class="dia">Tarde / Noche</span><span class="hrs">17:00 – 22:00</span></div>
+          </div>
+        </div>
+        <div class="info-block">
+          <h4>Ubicación</h4>
+          <p style="font-size:14px;color:rgba(46,46,46,0.75);line-height:1.6">Esquina Alvear y Las Heras<br>Frías, Santiago del Estero</p>
+        </div>
+        <div class="info-block">
+          <h4>Seguinos</h4>
+          <div class="social-links">
+            <a href="https://www.instagram.com/qsabor_panaderia/" target="_blank" rel="noopener noreferrer" class="social-link social-ig" aria-label="Instagram">
+              <div class="social-icon-wrap">
+                <svg viewBox="0 0 24 24"><path fill="white" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+              </div>
+              <span class="social-name">Instagram</span>
+            </a>
+            <a href="https://www.tiktok.com/@qsabor_panaderia" target="_blank" rel="noopener noreferrer" class="social-link social-tk" aria-label="TikTok">
+              <div class="social-icon-wrap">
+                <svg viewBox="0 0 24 24"><path fill="white" d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.79a4.85 4.85 0 01-1.01-.1z"/></svg>
+              </div>
+              <span class="social-name">TikTok</span>
+            </a>
+            <a href="https://wa.me/543854766022" target="_blank" rel="noopener noreferrer" class="social-link social-wa" aria-label="WhatsApp">
+              <div class="social-icon-wrap">
+                <svg viewBox="0 0 24 24"><path fill="white" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              </div>
+              <span class="social-name">WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ════════════════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="footer-logo-script">Q'Sabor</span>
+        <span class="footer-logo-sub">Panificados</span>
+        <p class="footer-tagline">Panificados artesanales hechos con<br>amor y los mejores ingredientes.<br>Desde 2026 en Frías, Santiago del Estero.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/qsabor_panaderia/" target="_blank" rel="noopener noreferrer" class="footer-social-link social-ig" aria-label="Instagram"><svg viewBox="0 0 24 24"><path fill="white" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+          <a href="https://www.tiktok.com/@qsabor_panaderia" target="_blank" rel="noopener noreferrer" class="footer-social-link social-tk" aria-label="TikTok"><svg viewBox="0 0 24 24"><path fill="white" d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.79a4.85 4.85 0 01-1.01-.1z"/></svg></a>
+          <a href="https://wa.me/543854766022" target="_blank" rel="noopener noreferrer" class="footer-social-link social-wa" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path fill="white" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Navegación</h5>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li><li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#productos">Productos</a></li><li><a href="#carta">Carta</a></li>
+          <li><a href="#tiendas">Local</a></li><li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Productos</h5>
+        <ul>
+          <li><a href="#carta">Bizcochitos</a></li><li><a href="#carta">Alfajores</a></li>
+          <li><a href="#carta">Chipá</a></li><li><a href="#carta">Grisines</a></li>
+          <li><a href="#carta">Facturas</a></li><li><a href="#carta">Ver toda la carta</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contacto</h5>
+        <div class="footer-contact-item"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.4a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16v.92z"/></svg><span>+54 385 476-6022</span></div>
+        <div class="footer-contact-item"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Esquina Alvear y Las Heras, Frías, Stgo. del Estero</span></div>
+        <div class="footer-contact-item"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>@qsabor_panaderia</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2026 Q'Sabor Panificados. Todos los derechos reservados.</span>
+    </div>
+  </footer>
+
+  <!-- ═══ FLOATING WHATSAPP BUTTON ═════════════════════════════════════════ -->
+  <a href="https://wa.me/543854766022?text=Hola!%20Quiero%20hacer%20un%20pedido%20%F0%9F%8D%9E" target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="Contactar por WhatsApp">
+    <svg width="30" height="30" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script>
+    /* ─── SEAMLESS VIDEO LOOP (crossfade entre dos instancias) ────────── */
+    (function() {
+      var vidA   = document.getElementById('vidA');
+      var vidB   = document.getElementById('vidB');
+      if (!vidA || !vidB) return;
+
+      var FADE   = 1.8;   // duración del crossfade en segundos
+      var active = vidA;
+      var standby = vidB;
+      var fading = false;
+
+      function crossfade() {
+        if (fading) return;
+        fading = true;
+
+        standby.currentTime = 0;
+        standby.play().catch(function() {});
+
+        standby.style.opacity = '1';   // fade in del standby
+        active.style.opacity  = '0';   // fade out del activo
+
+        setTimeout(function() {
+          active.pause();
+          active.removeEventListener('timeupdate', checkLoop);
+
+          // Intercambiar roles
+          var tmp = active; active = standby; standby = tmp;
+
+          standby.style.opacity = '0';
+          active.addEventListener('timeupdate', checkLoop);
+          fading = false;
+        }, (FADE + 0.2) * 1000);
+      }
+
+      function checkLoop() {
+        if (!active.duration || fading) return;
+        // Disparar el crossfade cuando faltan FADE segundos para el final
+        if (active.duration - active.currentTime <= FADE) crossfade();
+      }
+
+      // Iniciar video A en cuanto cargue
+      vidA.addEventListener('loadedmetadata', function() {
+        vidA.play().catch(function() {});
+      });
+      vidA.addEventListener('timeupdate', checkLoop);
+    })();
+    /* ─── /SEAMLESS VIDEO LOOP ─────────────────────────────────────────── */
+
+    /* ─── LOADER ──────────────────────────────────────────────────────── */
+    (function() {
+      const loader = document.getElementById('loader');
+      const ring   = document.getElementById('ldrRing');
+      const pctEl  = document.getElementById('ldrPct');
+      const skipEl = document.getElementById('ldrSkip');
+      const CIRCUM = 263.9;
+      let progress  = 0;
+      let dismissed = false;
+
+      /* --- Generar partículas flotantes (harina / granos) ------------- */
+      var COLORS = [
+        'rgba(220,200,161,VAL)', // crema
+        'rgba(157,192,64,VAL)',  // verde acento
+        'rgba(255,240,200,VAL)', // dorado
+      ];
+      for (var i = 0; i < 24; i++) {
+        var p    = document.createElement('i');
+        p.className = 'ldr-p';
+        var size = (Math.random() * 5 + 1.5).toFixed(1);
+        var col  = COLORS[Math.floor(Math.random() * COLORS.length)]
+                    .replace('VAL', (Math.random() * 0.45 + 0.15).toFixed(2));
+        p.style.cssText =
+          'width:'  + size + 'px;' +
+          'height:' + size + 'px;' +
+          'left:'   + (Math.random() * 92 + 4).toFixed(1) + '%;' +
+          'bottom:-8px;' +
+          'background:' + col + ';' +
+          '--d:'  + (Math.random() * 2.5 + 2.2).toFixed(1) + 's;' +
+          '--dl:' + (Math.random() * 4.5).toFixed(1) + 's;';
+        loader.appendChild(p);
+      }
+
+      /* --- Bloquear scroll mientras carga ---------------------------- */
+      document.body.style.overflow = 'hidden';
+
+      /* --- Dismiss / ocultar loader ---------------------------------- */
+      function dismiss() {
+        if (dismissed) return;
+        dismissed = true;
+        loader.classList.add('fade-out');
+        document.body.style.overflow = '';
+        setTimeout(function() { if (loader.parentNode) loader.remove(); }, 850);
+      }
+
+      /* --- Click: saltar si ya cargó > 45% -------------------------- */
+      loader.addEventListener('click', function() {
+        if (progress >= 45) dismiss();
+      });
+
+      /* --- Animación del progreso ------------------------------------ */
+      var interval = setInterval(function() {
+        var step = progress < 60 ? 1.5 : progress < 85 ? 0.75 : 0.28;
+        progress  = Math.min(100, progress + step);
+        ring.style.strokeDashoffset = CIRCUM * (1 - progress / 100);
+        pctEl.innerHTML = Math.floor(progress) + '<small>%</small>';
+        if (progress >= 72) skipEl.classList.add('show');
+        if (progress >= 100) {
+          clearInterval(interval);
+          setTimeout(dismiss, 1000);
+        }
+      }, 28);
+    })();
+    /* ─── /LOADER ─────────────────────────────────────────────────────── */
+
+    // Hamburger menu
+    const hamburger = document.getElementById('hamburger');
+    const navLinks  = document.getElementById('navLinks');
+    hamburger.addEventListener('click', function() {
+      this.classList.toggle('open');
+      navLinks.classList.toggle('mobile-open');
+    });
+    // Close mobile menu on link click
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        hamburger.classList.remove('open');
+        navLinks.classList.remove('mobile-open');
+      });
+    });
+
+    // Navbar: transparente sobre hero, sólida al hacer scroll (solo mobile)
+    (function() {
+      var nav = document.querySelector('.navbar');
+      function onScroll() {
+        if (window.innerWidth > 768) { nav.classList.remove('scrolled'); return; }
+        if (window.scrollY > window.innerHeight * 0.5) {
+          nav.classList.add('scrolled');
+        } else {
+          nav.classList.remove('scrolled');
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', onScroll);
+      onScroll();
+    })();
+
+    // Carta: envolver .carta-img en .carta-img-wrap + stagger al hacer scroll
+    (function() {
+      // Wrap images
+      document.querySelectorAll('.carta-item .carta-img').forEach(function(img) {
+        var wrap = document.createElement('div');
+        wrap.className = 'carta-img-wrap';
+        img.parentNode.insertBefore(wrap, img);
+        wrap.appendChild(img);
+      });
+      // Stagger animation on scroll
+      var cards = document.querySelectorAll('.carta-item');
+      if (!cards.length) return;
+      var cardObs = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('card-visible');
+            cardObs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.15 });
+      cards.forEach(function(card, i) {
+        card.style.animationDelay = (i % 4 * 0.08) + 's';
+        cardObs.observe(card);
+      });
+    })();
+
+    // Social icons: animate on scroll into view
+    (function() {
+      var socialLists = document.querySelectorAll('.social-links');
+      if (!socialLists.length) return;
+      var obs = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('social-animate');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.4 });
+      socialLists.forEach(function(el) { obs.observe(el); });
+    })();
+
+    // Reveal: fade-up animation para secciones al hacer scroll
+    (function() {
+      var revealEls = document.querySelectorAll('.reveal');
+      if (!revealEls.length) return;
+      var revObs = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            revObs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      revealEls.forEach(function(el) { revObs.observe(el); });
+    })();
+
+    // Acordeón carta
+    (function() {
+      document.querySelectorAll('.carta-cat-btn').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          var body = this.parentElement.querySelector('.carta-cat-body');
+          var isOpen = this.classList.contains('open');
+          this.classList.toggle('open');
+          this.setAttribute('aria-expanded', !isOpen);
+          body.classList.toggle('open');
+        });
+      });
+    })();
+
+    // Contacto form → WhatsApp
+    function contactoWA(e) {
+      e.preventDefault();
+      var nombre = (document.getElementById('ctcNombre').value || '').trim();
+      var msg    = (document.getElementById('ctcMsg').value || '').trim();
+      var texto  = 'Hola! Soy ' + (nombre || 'un cliente') + '.' + (msg ? ' ' + msg : ' Quiero hacer una consulta.');
+      window.open('https://wa.me/543854766022?text=' + encodeURIComponent(texto), '_blank');
+    }
+
+    // Active nav link on scroll
+    const sections = document.querySelectorAll('section[id], nav[id]');
+    const allLinks  = document.querySelectorAll('.nav-links a');
+    const observer  = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          allLinks.forEach(l => l.classList.remove('active'));
+          const active = document.querySelector(`.nav-links a[href="#${entry.target.id}"]`);
+          if (active) active.classList.add('active');
+        }
+      });
+    }, { threshold: 0.35 });
+    sections.forEach(s => observer.observe(s));
+  </script>
+</body>
+</html>
